@@ -6,7 +6,7 @@ Radhika Singh · Gianna Carlson · Hansika Addanki · ShengYao Liu
 
 ENGL 396 · University of Washington
 
-[Get Started](#/home)
+[Get Started](/home)
 
 <!-- background color -->
 ![color](#4b2e83)

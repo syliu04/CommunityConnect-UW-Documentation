@@ -1,4 +1,4 @@
-- [Home](home.md)
+- [Home](/home)
 
 - **Overviews**
   - [Conceptual Overview for Students](overviews/students.md)
