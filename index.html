@@ -23,6 +23,10 @@
       },
       subMaxLevel: 2,
       auto2top: true,
+      // Always check GitHub Pages for the latest .md files instead of reusing stale cached copies
+      requestHeaders: {
+        'cache-control': 'no-cache'
+      },
       search: {
         placeholder: 'Search the docs',
         noData: 'No results found.',
