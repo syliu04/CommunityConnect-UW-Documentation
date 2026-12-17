@@ -87,6 +87,7 @@ CCUW runs on the GivePulse platform, which supports integrations with learning m
 * **Point Assignments & Badge Progress:** Cumulative Scorecard points and milestones tracked toward credentials like the NextGen Badge.
 
 **Data Visibility & Privacy**
+
 What faculty can view in CCUW—such as student profiles, logged hours, and reflections—depends on their course role and UW privacy settings. Whenever faculty access, export, or share CCUW data (for grading, presentations, or reports), they must protect student privacy by never publishing personally identifying records, private reflections, system credentials, or unverified assumptions about FERPA settings.
 
 
