@@ -1,7 +1,5 @@
 # Faculty User Guide: Managing the Civic Health Scorecard
 
-<span class="audience">Audience: Faculty, staff, and program coordinators</span>
-
 This guide provides instructions for CommunityConnectUW faculty, staff, and program coordinators who use the Civic Health Scorecard. It explains how to incorporate engagement opportunities for students on the Civic Health Scorecard.
 
 **Prerequisites for all tasks:**
