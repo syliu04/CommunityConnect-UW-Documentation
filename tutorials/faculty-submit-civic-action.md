@@ -2,7 +2,7 @@
 
 **Steps:**
 
-1. Open the New Action Submission Guide.
+1. Open the New Action Submission Guide [here](https://cele.uw.edu/students/opportunities/civic-health-scorecard/new-action-submission-guide/).
 2. Select **Submit a New Action** to open the submission form.
 
    ![New Action Submission Guide webpage with the Submit a New Action button circled](../images/faculty/03-submit-new-action-button.png ':size=612')
@@ -11,6 +11,6 @@
 
    ![Submission form introduction describing what to include and how long the form takes](../images/faculty/04-event-submission-form.png ':size=620')
 
-4. Review and submit the recommendation.
+4. Review and click the submit button to send in the recommendation.
 
-   CELE will review the submission, may request additional information, and will prepare approved opportunities for publication.
+CELE will review the submission, may request additional information, and will prepare approved opportunities for publication.
