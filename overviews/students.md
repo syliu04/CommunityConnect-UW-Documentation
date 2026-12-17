@@ -1,6 +1,6 @@
 # Conceptual Overview for Students
 
-Community Connect UW (CCUW) is a hub where University of Washington students, faculty, and staff work with community partners to tackle today’s most pressing challenges, making a difference across Washington and around the world. It is a browser-based interface for discovering events and actions, managing an account, submitting **Impacts**, viewing applicable opportunities, and checking progress. UW users can access campus-linked services by logging in with their UW username and password.
+Community Connect UW (CCUW) is a hub where University of Washington students, faculty, and staff work with community partners to tackle today’s most pressing challenges, making a difference across Washington and around the world. It is a browser-based interface for discovering events and actions, managing an account, submitting Impacts (a record of completed participation), viewing applicable opportunities, and checking progress. UW users can access campus-linked services by logging in with their UW username and password.
 
 ## What can CCUW do?
 
@@ -13,8 +13,8 @@ Community Connect UW (CCUW) is a hub where University of Washington students, fa
 ### Badge and milestone logic
 
 CCUW uses milestone logic—a system where small, everyday activities stack toward larger, recognized achievements:
-  * **Points:** The Scorecard assigns point values to individual activities like volunteering, attending events, or taking community-engaged courses.
-  * **Milestones and Badges:** Reaching key point and hour thresholds unlocks digital badges. For example, the NextGen Badge is one credential that requires 250 qualifying Scorecard points, a 100-hour Centerpiece Activity, and a reflection.
+  * **Points:** The Civic Health Scorecard assigns point values to individual activities like volunteering, attending events, or taking community-engaged courses.
+  * **Milestones and Badges:** Reaching key point and hour thresholds unlocks digital badges. For example, the NextGen Civic Leader Badge is one credential that requires 250 qualifying Scorecard points, a 100-hour Centerpiece Activity (a sustained community project or leadership experience), and a reflection.
 
   **Why it matters:**
   
@@ -28,13 +28,12 @@ An Impact is a record of a user’s completed participation. Depending on the ac
 
 Civic engagement at UW happens across community-engaged courses, RSOs, volunteering, environmental work, democratic participation, and arts and culture, but those experiences are often spread across different clubs and departments. CCUW brings those activities together in one place so involvement can be easily tracked over time. Through the Scorecard and digital badges, both the variety and sustained depth of a student's work can be organized, reflected upon, and showcased.
 
-* **Discoverability:** The Scorecard assigns point values to individual activities like volunteering, attending events, or taking community-engaged courses.
-* **Documentation:** Reaching key point and hour thresholds unlocks digital badges. For example, the NextGen Badge is one credential that requires 250 qualifying Scorecard points, a 100-hour Centerpiece Activity, and a reflection.
+* **Discoverability:** Community-engaged classes, campus organizations, and local volunteer opportunities across UW can be explored in one central hub.
+* **Documentation:** Participation, service hours, and reflections can be logged and saved for specific projects and events.
 * **Recognition:** Points are earned for eligible activities and build toward verified badges—such as the NextGen Badge—that can be shared on resumes and internship applications.
  
 ## Parts and Tools of CCUW
 
-* User interface
   * **Finding Your Community (Campus Groups):** Whether a student is trying to make friends during their first quarter or looking for leadership roles in their major, they can browse and connect directly with affiliated UW organizations and programs that match their interests.
   * **Learning Beyond the Classroom (Courses):** When planning their upcoming quarterly schedule, students can search across UW campuses to find community-engaged classes—allowing them to earn academic credit while working on real-world projects.
   * **Getting Involved on the Spot (Opportunities):** If a student has a free afternoon or wants to volunteer over the weekend, they can discover upcoming events, workshops, and service opportunities hosted by UW groups and local community partners.
@@ -45,7 +44,7 @@ Civic engagement at UW happens across community-engaged courses, RSOs, volunteer
 
 | Can do | Cannot do automatically / limitation |
 | :---- | :---- |
-| **Display Civic Actions and events** | List every possible UW or community activity without someone adding it. |
+| **Display eligible civic activities and events** | List every possible UW or community activity without someone adding it. |
 | **Accept Impact submissions** | Automatically verify event attendance as a valid Impact without required proof or documentation. |
 | **Award pre-set points for completed activities** | Give every action the same point value—or count activities that don't meet eligibility rules. |
 | **Collect reflections and supporting information** | Verify whether a reflection is thoughtful or meaningful—it only checks that a submission was made. |
