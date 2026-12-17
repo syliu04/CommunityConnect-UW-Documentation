@@ -25,7 +25,8 @@ CCUW is integrated with Canvas:
   3. A pre-selected shortlist of multiple opportunities grouped together by faculty.
 * Faculty can encourage students to take action.
 * Faculty can use Canvas shortcuts to dashboards, which facilitates quick check of hours or reflections.
-  [Community Connect UW course dashboard](../images/faculty/Dashboard_pic.png)
+  ![Community Connect UW course dashboard](../images/faculty/Dashboard_pic.png)
+
   *Example Community Connect UW course dashboard accessed via Canvas, displaying Quick Stats (Students, Impacts, Hours) and course management tools.*
 * Faculty can see which partners and opportunities students work with.
 
