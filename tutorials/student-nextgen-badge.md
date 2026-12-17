@@ -1,7 +1,5 @@
 # How to Complete the NextGen Civic Leader Badge
 
-<span class="audience">Audience: Students</span>
-
 **Steps:**
 
 1. Open the NextGen Civic Leader Badge Guide.
