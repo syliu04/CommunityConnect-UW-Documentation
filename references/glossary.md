@@ -1,7 +1,5 @@
 # Glossary
 
-<span class="audience">Audience: Students and faculty</span>
-
 ## For Students
 
 **Centerpiece Activity**<br>
@@ -19,7 +17,7 @@ Recognizes your development as a civic leader across your UW experience. You ear
 **Upcoming Event**<br>
 Takes place on a specific date or during a defined period of time that students can document on the **Civic Health Scorecard**.
 
-## For Faculty and Staff
+## For Faculty
 
 **Course/Cohort Integration**<br>
 Areas where the **Civic Health Scorecard** can support an ongoing learning experience with respect to your curriculum, program activities, reflection, and/or student experiences.

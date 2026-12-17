@@ -1,7 +1,5 @@
 # Student FAQ
 
-<span class="audience">Audience: Students</span>
-
 ## Using the Scorecard
 
 ### What is the Civic Health Scorecard?

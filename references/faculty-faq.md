@@ -1,7 +1,5 @@
 # Faculty FAQ
 
-<span class="audience">Audience: Faculty, staff, and program coordinators</span>
-
 ### Can I request a Civic Health Scorecard and NextGen Civic Badge workshop?
 
 Yes. A workshop can help students understand the Civic Health Scorecard, explore Civic Actions, document their experiences, and see how their participation can contribute to the NextGen Civic Leader Badge.
