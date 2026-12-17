@@ -1,7 +1,5 @@
 # Glossary
 
-<span class="audience">Audience: Students and faculty</span>
-
 ## For Students
 
 **Centerpiece Activity**<br>
