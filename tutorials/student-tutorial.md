@@ -1,7 +1,5 @@
 # Student User Tutorial
 
-<span class="audience">Audience: Students</span>
-
 This guide provides instructions on how students can access and use the Civic Health Scorecard. It explains how students can add impacts on the website, access the leaderboard, check how many points they currently have, and how they can earn the NextGen Civic Leader Badge.
 
 **Prerequisites for all tasks:**
