@@ -12,7 +12,7 @@ It includes Civic Actions across five categories and gives you a growing record 
 
 ### Who can participate?
 
-The Civic Health Scorecard is designed for UW students interested in exploring and documenting civic and community engagement during their UW experience.
+UW students interested in exploring and documenting civic and community engagement during their UW experience.
 
 ### How do I access the Civic Health Scorecard?
 
@@ -26,7 +26,7 @@ Use the [**Civic Health Scorecard Guide →**](https://cele.uw.edu/students/oppo
 
 ### What counts as Civic Engagement?
 
-More than you might think. Civic engagement can include volunteering, voting, participating in dialogue, supporting your community, engaging with arts and culture, caring for the environment, learning about public issues, participating in organizations, and many other ways of contributing to civic and community life.
+Civic engagement can include volunteering, voting, participating in dialogue, supporting your community, engaging with arts and culture, caring for the environment, learning about public issues, participating in organizations, and many other ways of contributing to civic and community life.
 
 The Scorecard includes five categories: **Arts & Culture, Civic Dialogue, Community Well-Being, Democratic Engagement, and Environmental & Land Stewardship.**
 
@@ -34,7 +34,7 @@ The Scorecard includes five categories: **Arts & Culture, Civic Dialogue, Commun
 
 ### What do the five Civic Engagement categories mean?
 
-You become a more well-rounded individual through purposeful participation in opportunities offered throughout these categories.
+You will become a more well-rounded individual through purposeful participation in the opportunities offered throughout these categories.
 
 **Arts & Culture**: Explore cultural traditions, creative expression, and reflect on how community experiences are shaped.
 
@@ -59,7 +59,7 @@ Open the Civic Health Scorecard to browse Civic Actions across the five categori
 
 ### Can something I already did count?
 
-It depends. Browse the existing Civic Actions to see whether one fits your experience. If it does, review the action's requirements before submitting your Impact. If your experience is not represented by an existing Civic Action, you can suggest a new one.
+Browse the existing Civic Actions to see whether one fits your experience. If it does, review the action's requirements before submitting your Impact. If your experience is not represented by an existing Civic Action, you can suggest a new one.
 
 [**Browse Civic Actions →**](https://uw.givepulse.com/group/1246545-community-connect-uw)
 
@@ -67,11 +67,11 @@ It depends. Browse the existing Civic Actions to see whether one fits your exper
 
 ### Should I click “Register” or “Add Impact”?
 
-Choose Add Impact if you have already completed the Civic Action. If not, click Register to show your participation in an upcoming Civic Action. After completing a Civic Action, return to the specific Civic Action through the Civic Health Scorecard and select Add Impact. Register is not how you submit a completed Scorecard action.
+Choose Add Impact if you have already completed the Civic Action. If not, click Register to show your participation in an upcoming Civic Action. After completing a Civic Action, return to the specific Civic Action through the Civic Health Scorecard and select Add Impact. Do not use Register to submit a completed Scorecard action.
 
 ### What should I write in my reflection?
 
-Use three simple questions:
+Use the following three questions to guide your response:
 
 **What?** What happened? What did you do or experience?
 
@@ -83,7 +83,7 @@ Your reflection does not need to sound formal. Focus on your actual experience a
 
 ### What documentation do I need?
 
-Documentation requirements vary by Civic Action. Open the specific action and check its instructions to see what, if anything, you need to submit. It is a good idea to check the requirements before participating so you know what to save.
+Documentation requirements vary by Civic Action. Open the specific action and check its instructions to see what, if anything, you need to submit. Check the requirements before participating so you know what to save.
 
 ### How do I receive Scorecard points?
 
@@ -133,7 +133,7 @@ Yes. If you know about an ongoing activity, resource, program, or opportunity th
 
 ### Can I submit an upcoming event?
 
-Yes. Submit a dated event that connects with civic learning, leadership, dialogue, community engagement, public service, or another Scorecard area.
+Yes. Submit an event with an associated date that connects with civic learning, leadership, dialogue, community engagement, public service, or another Scorecard area.
 
 [**Submit an Upcoming Event →**](https://forms.cloud.microsoft/r/JQ85wf43Kk)
 
@@ -141,7 +141,7 @@ Yes. Submit a dated event that connects with civic learning, leadership, dialogu
 
 ### What is the difference between a Civic Action and an Upcoming Event?
 
-A **Civic Action** is generally an ongoing activity, resource, program, or opportunity students can complete.
+A **Civic Action** is an ongoing activity, resource, program, or opportunity students can complete.
 
 An **Upcoming Event** takes place on a specific date or during a defined period of time.
 
