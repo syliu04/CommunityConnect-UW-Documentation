@@ -1,7 +1,5 @@
 # How to Log In and Access the Civic Health Scorecard
 
-<span class="audience">Audience: Students</span>
-
 **Steps:**
 
 1. Navigate to [https://uw.givepulse.com/](https://uw.givepulse.com/).
