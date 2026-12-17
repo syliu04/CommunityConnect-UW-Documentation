@@ -2,7 +2,7 @@
 
 **Steps:**
 
-1. Open the Course/Cohort Integration webpage.
+1. Open the Course/Cohort Integration webpage [here](https://cele.uw.edu/students/opportunities/civic-health-scorecard/request-course-cohort-scorecard-badge-integration/).
 2. Select **Request a Workshop.**
 3. Complete the form with information about your course, cohort, or program and what you hope students will gain.
 
