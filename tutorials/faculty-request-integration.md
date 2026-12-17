@@ -8,5 +8,5 @@
 
    ![Request form introduction explaining that CELE will follow up after you describe your group](../images/faculty/02-workshop-request-form.png ':size=600')
 
-4. Review and submit your request.
-5. Prepare for CELE's follow-up conversation to identify appropriate integration opportunities.
+4. Review and click submit at the end of the form.
+5. Refer to your submitted form to prepare for CELE's follow-up conversation.
