@@ -16,9 +16,9 @@ CCUW uses milestone logic—a system where small, everyday activities stack towa
   * **Points:** The Civic Health Scorecard assigns point values to individual activities like volunteering, attending events, or taking community-engaged courses.
   * **Milestones and Badges:** Reaching key point and hour thresholds unlocks digital badges. For example, the NextGen Civic Leader Badge is one credential that requires 250 qualifying Scorecard points, a 100-hour Centerpiece Activity (a sustained community project or leadership experience), and a reflection.
 
-  **Why it matters:**
+**Why it matters:**
   
-  Instead of letting campus involvement feel scattered, points keep students motivated along the way—turning one-off volunteer hours and classes into a verified badge they can showcase on a resume or internship application.
+Instead of letting campus involvement feel scattered, points keep students motivated along the way—turning one-off volunteer hours and classes into a verified badge they can showcase on a resume or internship application.
 
 ### What is an impact?
 
