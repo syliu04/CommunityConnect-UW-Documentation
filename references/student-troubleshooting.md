@@ -1,7 +1,5 @@
 # Troubleshooting
 
-<span class="audience">Audience: Students</span>
-
 ### **I can't find the Civic Health Scorecard.**
 
    Make sure you are signed in at [uw.givepulse.com](http://uw.givepulse.com) using your UW NetID. You can then use the direct link:
