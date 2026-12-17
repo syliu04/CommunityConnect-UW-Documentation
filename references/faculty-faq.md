@@ -40,7 +40,7 @@ The Civic Health Scorecard Guide provides a simple walkthrough for finding a Civ
 
 ### Is my CommunityConnectUW profile public?
 
-This depends on your account's privacy settings. Log in to CommunityConnectUW. Click your profile icon, open your account settings, look for Privacy Settings or a Private Profile option then check whether your profile is marked private.
+This depends on your account's privacy settings. Log in to [CommunityConnectUW](https://www.washington.edu/community-engagement/ccuw/). Click your profile icon, open your account settings, look for Privacy Settings or a Private Profile option then check whether your profile is marked private.
 
 ### What if I still need help?
 
