@@ -1,7 +1,5 @@
 # Submitting an Upcoming Event
 
-<span class="audience">Audience: Faculty, staff, and program coordinators</span>
-
 **Steps:**
 
 1. Open the Upcoming Event Submission Guide.
