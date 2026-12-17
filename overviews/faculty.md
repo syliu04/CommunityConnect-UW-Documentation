@@ -70,7 +70,7 @@ CCUW runs on the GivePulse platform, which supports integrations with learning m
 
 1. **Discovery (CommunityConnectUW & Scorecard):** A student browses UW’s branded CCUW portal (or an embedded Canvas link) to find a Civic Action organized under one of the five Scorecard categories.
 2. **Participation & Submission (Student → CCUW):** After completing the activity, the student logs an Impact record and written reflection directly inside CCUW.
-3. **Data Storage & Verification (GivePulse & Course Reviewers):** GivePulse stores the submission in the underlying database, where faculty, or community partners can review and verify the entry.
+3. **Data Storage & Verification (GivePulse & Course Reviewers):** GivePulse stores the submission in the underlying database, where faculty or community partners can review and verify the entry.
 4. **Point Accumulation (Civic Health Scorecard):** Once verified as eligible, the activity contributes its assigned point value toward the student’s cumulative Scorecard total.
 5. **Credential Review (NextGen Civic Leader Badge):** When a student reaches 250 Scorecard points, completes a separate 100+ hour Centerpiece Activity, and submits a final reflection, CCUW staff evaluate the full portfolio to award the badge.
 
@@ -78,7 +78,7 @@ CCUW runs on the GivePulse platform, which supports integrations with learning m
 
 ## Data Overview & Privacy Considerations
 
-* Key Records Tracked in CCUW
+**Key Records Tracked in CCUW**
 * **Users:** Profiles for students, faculty, staff, and community partners, each with role-based permissions.
 * **Organizations / Groups:** Courses, UW departments, RSOs, and community partners hosting engagement.
 * **Events / Opportunities:** Specific service projects, shifts, or course placements available to students.
@@ -87,7 +87,7 @@ CCUW runs on the GivePulse platform, which supports integrations with learning m
 * **Point Assignments & Badge Progress:** Cumulative Scorecard points and milestones tracked toward credentials like the NextGen Badge.
 
 **Data Visibility & Privacy**
-What faculty can view in CCUW—such as student profiles, logged hours, and reflections—depends on their course role and UW privacy settings. Whenever faculty access, export, or share CCUW data (for grading, presentations, or reports), they must protect student privacy by never publishing personally identifying records, private reflections, system credentials, or unverified assumptions about FERPA settings
+What faculty can view in CCUW—such as student profiles, logged hours, and reflections—depends on their course role and UW privacy settings. Whenever faculty access, export, or share CCUW data (for grading, presentations, or reports), they must protect student privacy by never publishing personally identifying records, private reflections, system credentials, or unverified assumptions about FERPA settings.
 
 
 ## What the System Can and Cannot Do
@@ -96,7 +96,7 @@ What faculty can view in CCUW—such as student profiles, logged hours, and refl
 | :---- | :---- |
 | **Publish and organize eligible actions and events** | Automatically include every civic experience at UW. |
 | **Receive structured participation and reflection records** | Validate every claim or evaluate reflection quality without human review. |
-| **Associate configured point values with eligible actions** | Treat point totals as a universal measure of civic impact. |
+| **Associate pre-set point values with eligible actions** | Treat point totals as a universal measure of civic impact. |
 | **Export course engagement records and hours as CSV files** | Deliver ready-to-use spreadsheets—exports still need review for duplicates, missing tags, and formatting differences. |
 | **Connect with select campus tools like Canvas to streamline course links and rosters** | Automatically sync with every campus system or external database without prior setup and coordination with CCUW staff. |
 | **Support progress toward Badge recognition** | Automatically certify all Centerpiece and reflection criteria without CCUW staff review. |
