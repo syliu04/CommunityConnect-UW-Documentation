@@ -2,13 +2,13 @@
 
 <span class="audience">Audience: Students</span>
 
-1. **I can't find the Civic Health Scorecard.**
+### **I can't find the Civic Health Scorecard.**
 
    Make sure you are signed in at [uw.givepulse.com](http://uw.givepulse.com) using your UW NetID. You can then use the direct link:
 
    [**Open the Civic Health Scorecard →**](https://uw.givepulse.com/group/1246545-community-connect-uw)
 
-2. **I don't see the event I'm looking for.**
+### **I don't see the event I'm looking for.**
 
    First, check the Scorecard's upcoming events page.
 
@@ -18,7 +18,7 @@
 
    [**Submit an Upcoming Event →**](https://forms.cloud.microsoft/r/JQ85wf43Kk)
 
-3. **I can't find a Civic Action that fits what I'm doing.**
+### **I can't find a Civic Action that fits what I'm doing.**
 
    Browse the five Scorecard categories first. Your experience may fit an existing Civic Action that is broader than the specific program or activity you are completing.
 
@@ -26,13 +26,13 @@
 
    [**Suggest a New Civic Action →**](https://forms.cloud.microsoft/r/YyQc5Z3BjZ)
 
-4. **I submitted an Impact but don't see the points I expected.**
+### **I submitted an Impact but don't see the points I expected.**
 
    Return to the Civic Action and review its requirements. Confirm that you used Add Impact from the correct Civic Action and included any requested information or documentation. If you still need help, review the Scorecard Guide.
 
    [**View the Scorecard Guide →**](https://cele.uw.edu/students/opportunities/civic-health-scorecard/getting-started-with-the-civic-health-scorecard/)
 
-5. **I'm stuck on the reflection.**
+### **I'm stuck on the reflection.**
 
    **What?** What happened?
 
