@@ -32,16 +32,12 @@
 
    [**View the Scorecard Guide →**](https://cele.uw.edu/students/opportunities/civic-health-scorecard/getting-started-with-the-civic-health-scorecard/)
 
-5. **I don't know what documentation to submit.**
-
-   Open the specific Civic Action and review its instructions. Documentation requirements vary by action, so use the requirements listed on that Civic Action's page.
-
-6. **I'm stuck on the reflection.**
+5. **I'm stuck on the reflection.**
 
    **What?** What happened?
 
-   **So What?** Why did it matter?
+   **So what?** Why did it matter?
 
-   **Now What?** What will you carry forward or do next?
+   **Now what?** What will you carry forward or do next?
 
    Your reflection does not need to be formal. Focus on your actual experience and why it mattered.
