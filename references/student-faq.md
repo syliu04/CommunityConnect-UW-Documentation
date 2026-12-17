@@ -67,7 +67,7 @@ It depends. Browse the existing Civic Actions to see whether one fits your exper
 
 ### Should I click “Register” or “Add Impact”?
 
-Choose Add Impact, not Register. After completing a Civic Action, return to the specific Civic Action through the Civic Health Scorecard and select Add Impact. Register is not how you submit a completed Scorecard action.
+Choose Add Impact if you have already completed the Civic Action. If not, click Register to show your participation in an upcoming Civic Action. After completing a Civic Action, return to the specific Civic Action through the Civic Health Scorecard and select Add Impact. Register is not how you submit a completed Scorecard action.
 
 ### What should I write in my reflection?
 
@@ -75,9 +75,9 @@ Use three simple questions:
 
 **What?** What happened? What did you do or experience?
 
-**So What?** Why did it matter? What did you learn, contribute, notice, or better understand?
+**So what?** Why did it matter? What did you learn, contribute, notice, or better understand?
 
-**Now What?** What will you carry forward or do next?
+**Now what?** What will you carry forward or do next?
 
 Your reflection does not need to sound formal. Focus on your actual experience and why it mattered.
 
