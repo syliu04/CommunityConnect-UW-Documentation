@@ -1,7 +1,5 @@
 # How to Check Your Scorecard Points and Leaderboard
 
-<span class="audience">Audience: Students</span>
-
 **Steps:**
 
 1. Log in and navigate to the Civic Health Scorecard homepage.
