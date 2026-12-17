@@ -1,7 +1,5 @@
 # Requesting a Civic Health Scorecard & Badge Workshop
 
-<span class="audience">Audience: Faculty (ex: staff and program coordinators) </span>
-
 This is run by the CELE (Community Engagement & Leadership Education) Center that introduces students to tracking civic engagement and earning the NextGen Civic Leader Badge.
 
 **Steps:**
