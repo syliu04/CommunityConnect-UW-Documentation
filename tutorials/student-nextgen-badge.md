@@ -20,7 +20,7 @@
 
    ![NextGen Civic Leader Badge Tasks tab with the Centerpiece Activity Reflection task circled](../images/students/14-centerpiece-reflection-task.png ':size=590')
 
-8. Complete and submit the reflection. For more information, refer to Question 2 in Impacts, Reflections & Points in Student References.
+8. Complete and submit the reflection. For more information, refer to Question 2 in [Impacts, Reflections & Points in Student References](student-faq.md).
 9. Return to the NextGen Civic Leader Badge page in CommunityConnectUW to review your progress toward both requirements.
 
    ![CELE Center NextGen Civic Leader Badge Guide page with the View Your Badge Progress button circled](../images/students/15-badge-guide.png ':size=605')
