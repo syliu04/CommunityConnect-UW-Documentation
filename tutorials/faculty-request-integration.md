@@ -1,7 +1,5 @@
 # Requesting Course or Cohort Scorecard Integration
 
-<span class="audience">Audience: Faculty, staff, and program coordinators</span>
-
 **Steps:**
 
 1. Open the Course/Cohort Integration webpage.
