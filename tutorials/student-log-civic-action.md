@@ -1,7 +1,5 @@
 # How to Complete and Log a Civic Action
 
-<span class="audience">Audience: Students</span>
-
 **Steps:**
 
 1. Log in to CommunityConnectUW and open the Civic Health Scorecard.
