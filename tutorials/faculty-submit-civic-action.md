@@ -1,7 +1,5 @@
 # Submitting a New Civic Action
 
-<span class="audience">Audience: Faculty, staff, and program coordinators</span>
-
 **Steps:**
 
 1. Open the New Action Submission Guide.
