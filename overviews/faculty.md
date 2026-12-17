@@ -24,7 +24,7 @@ CCUW is integrated with Canvas:
   2. The full course catalog where students can browse all eligible placements or projects.
   3. A pre-selected shortlist of multiple opportunities grouped together by faculty.
 * Faculty can encourage students to take action.
-* Faculty can use Canvas shortcuts to dashboards, which facilitates quick check of hours or reflections.
+* Faculty can use Canvas shortcuts to dashboards, which facilitates quick check of hours or reflections.  
 * Faculty can see which partners and opportunities students work with.
 
 
