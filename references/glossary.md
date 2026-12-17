@@ -1,6 +1,6 @@
 # Glossary
 
-<span class="audience">Audience: Students, faculty, and staff</span>
+<span class="audience">Audience: Students and faculty</span>
 
 ## For Students
 
