@@ -1,12 +1,10 @@
 # Conceptual Overview for Students
 
-<span class="audience">Audience: Students</span>
-
 Community Connect UW (CCUW) is a hub where University of Washington students, faculty, and staff work with community partners to tackle today’s most pressing challenges, making a difference across Washington and around the world. It is a browser-based interface for discovering events and actions, managing an account, submitting **Impacts**, viewing applicable opportunities, and checking progress. UW users can access campus-linked services by logging in with their UW username and password.
 
 ## What can CCUW do?
 
-* It integrates information for a fuller picture of engagement across places, sectors, and campuses.
+* It integrates information on community-engaged courses, events, student organizations, and partner projects for a fuller picture of engagement across places, sectors, and campuses.
 * It integrates with Canvas, Collaboratory, and other systems.
 * It facilitates communication, finding collaborators on events and projects, data collection, and community-building.
 
@@ -14,7 +12,8 @@ Community Connect UW (CCUW) is a hub where University of Washington students, fa
 
 ### Badge and milestone logic
 
-The Scorecard recognizes activities through assigned point values. The NextGen Badge brings together 250 qualifying Scorecard points, a Centerpiece Activity of at least 100 hours, and reflection.
+CCUW uses milestone logic—a system where small, everyday activities stack toward larger, recognized achievements:
+
 
 ### What is an impact?
 
