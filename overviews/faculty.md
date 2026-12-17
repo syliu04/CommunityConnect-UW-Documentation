@@ -27,7 +27,7 @@ CCUW is integrated with Canvas:
 * Faculty can use Canvas shortcuts to dashboards, which facilitates quick check of hours or reflections.
   ![Community Connect UW course dashboard](../images/faculty/Dashboard_pic.png)
 
-  *Example Community Connect UW course dashboard accessed via Canvas, displaying Quick Stats (Students, Impacts, Hours) and course management tools.*
+  *Figure 1: Example Community Connect UW course dashboard accessed via Canvas, displaying Quick Stats (Students, Impacts, Hours) and course management tools.*
 * Faculty can see which partners and opportunities students work with.
 
 
