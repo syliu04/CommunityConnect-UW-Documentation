@@ -50,7 +50,7 @@ Faculty with course-level permissions can view engagement records and export dat
 
 ### 4. Connections with Canvas and other campus systems
 
-CCUW runs on the GivePulse platform, which supports integrations with learning management systems like Canvas. While Canvas course integration is available to streamline roster syncing and embedded links, automated connections with other campus databases or badge tracking tools depend on institutional setup and may not be active for every course. Faculty who need a specific integration enabled or verified for their class can coordinate directly with UW staff.
+CCUW runs on the GivePulse platform, which supports integrations with learning management systems like Canvas. While Canvas course integration is available to streamline roster syncing and embedded links, automated connections with other campus databases or badge tracking tools depend on institutional setup and may not be active for every course. Faculty who need a specific integration enabled or verified for their class can coordinate directly with CCUW staff.
 
 ## How CCUW Is Structured
 
@@ -69,7 +69,7 @@ CCUW runs on the GivePulse platform, which supports integrations with learning m
 2. **Participation & Submission (Student → CCUW):** After completing the activity, the student logs an Impact record and written reflection directly inside CCUW.
 3. **Data Storage & Verification (GivePulse & Course Reviewers):** GivePulse stores the submission in the underlying database, where faculty, or community partners can review and verify the entry.
 4. **Point Accumulation (Civic Health Scorecard):** Once verified as eligible, the activity contributes its assigned point value toward the student’s cumulative Scorecard total.
-5. **Credential Review (NextGen Civic Leader Badge):** When a student reaches 250 Scorecard points, completes a separate 100+ hour Centerpiece Activity, and submits a final reflection, UW staff evaluate the full portfolio to award the badge.
+5. **Credential Review (NextGen Civic Leader Badge):** When a student reaches 250 Scorecard points, completes a separate 100+ hour Centerpiece Activity, and submits a final reflection, CCUW staff evaluate the full portfolio to award the badge.
 
 **Note:** Individual steps such as activity verification and final badge evaluation require manual review rather than fully automated approval.
 
@@ -95,8 +95,8 @@ What faculty can view in CCUW—such as student profiles, logged hours, and refl
 | **Receive structured participation and reflection records** | Validate every claim or evaluate reflection quality without human review. |
 | **Associate configured point values with eligible actions** | Treat point totals as a universal measure of civic impact. |
 | **Export course engagement records and hours as CSV files** | Deliver ready-to-use spreadsheets—exports still need review for duplicates, missing tags, and formatting differences. |
-| **Connect with select campus tools like Canvas to streamline course links and rosters** | Automatically sync with every campus system or external database without prior setup and coordination with UW staff. |
-| **Support progress toward Badge recognition** | Automatically certify all Centerpiece and reflection criteria without UW staff review. |
+| **Connect with select campus tools like Canvas to streamline course links and rosters** | Automatically sync with every campus system or external database without prior setup and coordination with CCUW staff. |
+| **Support progress toward Badge recognition** | Automatically certify all Centerpiece and reflection criteria without CCUW staff review. |
 
 ## Developer and Documentation Use Cases
 
