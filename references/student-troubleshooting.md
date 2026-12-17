@@ -31,13 +31,4 @@
    Return to the Civic Action and review its requirements. Confirm that you used Add Impact from the correct Civic Action and included any requested information or documentation. If you still need help, review the Scorecard Guide.
 
    [**View the Scorecard Guide →**](https://cele.uw.edu/students/opportunities/civic-health-scorecard/getting-started-with-the-civic-health-scorecard/)
-
-### **I'm stuck on the reflection.**
-
-   **What?** What happened?
-
-   **So what?** Why did it matter?
-
-   **Now what?** What will you carry forward or do next?
-
-   Your reflection does not need to be formal. Focus on your actual experience and why it mattered.
+   
